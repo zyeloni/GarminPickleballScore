@@ -48,9 +48,21 @@ There's no easy way for me to figure out what watch can do that without testing 
 
 - ❌ epix 2
 
+### Untested (beta)
+
+These watches have a touch screen, but touch support in a data field has not been confirmed on a physical device yet. Feedback from beta testers is welcome.
+
+- ❓ fenix 9 (43mm, 47mm)
+- ❓ fenix 9 Pro (43mm, 47mm, 51mm)
+- ❓ fenix 9 Pro Solar (47mm, 51mm)
+
 ---
 
 ## Changelog
+
+### Version 0.6.0
+
+- Added: support for fenix 9, fenix 9 Pro and fenix 9 Pro Solar (untested, beta)
 
 ### Version 0.5.0
 
